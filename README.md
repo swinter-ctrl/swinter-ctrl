@@ -4,7 +4,7 @@
 
 **I build production-minded AI systems and full-stack web applications, from model training to deployed product.**
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/utkarsh-pal-020666289/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-1f2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://YOUR-RESUME-LINK"><img src="https://img.shields.io/badge/Resume-1f2937?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"/></a>
