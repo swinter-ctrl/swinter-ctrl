@@ -45,12 +45,17 @@ I'm a software engineer from India who likes building things end to end: trainin
 
 I've had **10 pull requests merged** in [FirstIssue.dev](https://github.com/anmolsah/firstissue.dev) and [SquadUp](https://github.com/Ankit-git801/squadup), with more in review at [Cal.com](https://github.com/calcom/cal.diy), [Cognee](https://github.com/topoteretes/cognee) and [Video2X](https://github.com/k4yt3x/video2x).
 
-Want to talk? Find me on LinkedIn 👇
+Want to talk? Find me here 👇
 
 <a href="https://www.linkedin.com/in/utkarsh-pal-020666289/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://leetcode.com/u/Swinter__X/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 
 ### My GitHub contributions summary
 
 <img src="https://streak-stats.demolab.com?user=swinter-ctrl&theme=dark&background=161B22&hide_border=true&ring=E5484D&fire=E5484D&currStreakLabel=E5484D" alt="GitHub streak"/>
 
 <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=swinter-ctrl&show_icons=true&theme=dark&bg_color=161B22&title_color=E5484D&icon_color=E5484D&hide_border=true&count_private=true&custom_title=Utkarsh's%20GitHub%20Stats" alt="GitHub stats"/>
+
+### My LeetCode progress
+
+<a href="https://leetcode.com/u/Swinter__X/"><img src="https://leetcard.jacoblin.cool/Swinter__X?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats"/></a>
