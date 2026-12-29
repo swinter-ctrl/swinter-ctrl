@@ -146,6 +146,8 @@ Classifies lung CT scans as benign or malignant and highlights the regions the m
 <a href="https://leetcode.com/u/Swinter__X/"><img src="https://leetcard.jacoblin.cool/Swinter__X?theme=dark&font=Inter" alt="LeetCode stats" height="170"/></a>
 </p>
 
+<a href="https://github.com/swinter-ctrl"><img src="https://github-readme-activity-graph.vercel.app/graph?username=swinter-ctrl&bg_color=0d1117&color=c9d1d9&line=a371f7&point=ffffff&area=true&area_color=a371f7&hide_border=true&title_color=a371f7&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%"/></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swinter-ctrl/swinter-ctrl/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/swinter-ctrl/swinter-ctrl/output/github-snake.svg" />
