@@ -17,7 +17,7 @@ I'm a software engineer from India who enjoys turning ideas into working product
 
 - 🤖 Building with **computer vision, LLM agents and machine learning**
 - 💻 Shipping **full-stack web apps** with React, TypeScript, Node.js and FastAPI
-- 🌍 **Open source contributor** with 10 merged pull requests
+- 🌍 **Open source contributor** with 12 merged pull requests
 - 🧠 Solving DSA problems on LeetCode (**157 solved**, incl. 75 medium and 23 hard)
 - 🚀 Open to **Software Engineer, ML Engineer and Full-Stack Developer** roles
 
@@ -126,6 +126,8 @@ Classifies lung CT scans as benign or malignant and highlights the regions the m
 
 - **[FirstIssue.dev](https://github.com/anmolsah/firstissue.dev)**: 8 merged PRs (features, CI and developer guides)
 - **[SquadUp](https://github.com/Ankit-git801/squadup)**: 2 merged PRs (Groq LLM provider and tests)
+- **[Kenri](https://github.com/SynthReaper/Kenri)**: 1 merged PR (clipboard and BarcodeDetector fallbacks in the receipt panel)
+- **[Sprout](https://github.com/priyanshiy1312-ui/Sprout)**: 1 merged PR (keyboard navigation and screen reader support)
 - PRs in review at **[Cal.com](https://github.com/calcom/cal.diy)**, **[Cognee](https://github.com/topoteretes/cognee)** and **[Video2X](https://github.com/k4yt3x/video2x)**
 
 ---
