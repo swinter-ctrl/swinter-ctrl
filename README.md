@@ -143,6 +143,7 @@ Classifies lung CT scans as benign or malignant and highlights the regions the m
 
 <p>
 <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=swinter-ctrl&show_icons=true&theme=dark&bg_color=0d1117&title_color=a371f7&icon_color=a371f7&hide_border=true&count_private=true" alt="GitHub stats" height="170"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=swinter-ctrl&layout=compact&theme=dark&bg_color=0d1117&title_color=a371f7&hide_border=true&langs_count=8" alt="Top languages" height="170"/>
 <a href="https://leetcode.com/u/Swinter__X/"><img src="https://leetcard.jacoblin.cool/Swinter__X?theme=dark&font=Inter" alt="LeetCode stats" height="170"/></a>
 </p>
 
