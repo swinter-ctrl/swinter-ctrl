@@ -82,46 +82,6 @@ I'm a software engineer from India who enjoys turning ideas into working product
 
 ---
 
-## 🚀 Featured Projects
-
-### 🦺 [SafetyVision](https://github.com/swinter-ctrl/safetyvision)
-
-Real-time safety monitoring for construction sites. It tracks every worker in the video, alerts when someone has no hardhat or walks into a danger zone, and compares CNN, ViT and HOG+SVM helmet classifiers.
-
-**Tech Stack:** YOLOv8 · ByteTrack · PyTorch · OpenCV
-
-### ✈️ [TripMate AI](https://github.com/swinter-ctrl/tripmate-ai) · [Live](https://tripmate-ai-0r6w.onrender.com)
-
-A travel planner run by a team of AI agents that research, plan and assemble a full trip itinerary together.
-
-**Tech Stack:** LangGraph · FastAPI · Groq
-
-### 🩺 [GlucoTwin](https://github.com/swinter-ctrl/GlucoTwin_BITMesra) · [Demo](https://youtu.be/gv5k_bhbCPM)
-
-A digital twin for Type 2 diabetes that predicts glucose spikes two hours ahead, explains the cause, and simulates what would prevent them.
-
-**Tech Stack:** Python · Machine Learning · Explainable AI
-
-### ✉️ [MailGen AI](https://github.com/swinter-ctrl/MailGen-AI) · [Live](https://mailgen-ai-eacj.onrender.com)
-
-Turns a one-line prompt into a complete job-outreach kit: a cold email, a LinkedIn DM and a follow-up email.
-
-**Tech Stack:** MongoDB · Express · React · Node.js · Groq · Docker
-
-### 🍽 [QuickDine](https://github.com/swinter-ctrl/quickdine) · [Live](https://quickdine-pi.vercel.app/)
-
-A restaurant table-booking platform with separate experiences for diners, restaurant owners and admins.
-
-**Tech Stack:** React · TypeScript · Express · MongoDB · JWT
-
-### 🫁 [Lung CT Classifier](https://github.com/swinter-ctrl/lung-cancer-classifier) · [Live](https://lung-ct-classifier.onrender.com)
-
-Classifies lung CT scans as benign or malignant and highlights the regions the model focused on with Grad-CAM.
-
-**Tech Stack:** PyTorch · EfficientNet · Streamlit
-
----
-
 ## 🌍 Open Source
 
 - **[FirstIssue.dev](https://github.com/anmolsah/firstissue.dev)**: 8 merged PRs (features, CI and developer guides)
