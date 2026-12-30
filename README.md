@@ -17,7 +17,7 @@ I'm a software engineer from India who enjoys turning ideas into working product
 
 - 🤖 Building with **computer vision, LLM agents and machine learning**
 - 💻 Shipping **full-stack web apps** with React, TypeScript, Node.js and FastAPI
-- 🌍 **Open source contributor** with 19 merged pull requests
+- 🌍 **Open source contributor** with 19 merged pull requests, selected as a contributor in **WoCS** and **SWoC**
 - 🧠 Solving DSA problems on LeetCode (**158 solved**, incl. 75 medium and 24 hard)
 - 🚀 Open to **Software Engineer, ML Engineer and Full-Stack Developer** roles
 
@@ -83,6 +83,8 @@ I'm a software engineer from India who enjoys turning ideas into working product
 ---
 
 ## 🌍 Open Source
+
+🏆 Selected as a contributor in **WoCS** and **SWoC (Social Winter of Code)**
 
 - **[FirstIssue.dev](https://github.com/anmolsah/firstissue.dev)**: 8 merged PRs (features, CI and developer guides)
 - **[Kenri](https://github.com/SynthReaper/Kenri)**: 6 merged PRs (encrypted vault backup, receipt verification page, key validation and UI fixes)
