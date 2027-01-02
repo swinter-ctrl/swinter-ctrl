@@ -7,7 +7,7 @@
 <a href="https://github.com/swinter-ctrl?tab=followers"><img src="https://img.shields.io/github/followers/swinter-ctrl?style=flat-square&logo=github&labelColor=0d1117&color=a371f7&label=followers"></a>
 <img src="https://komarev.com/ghpvc/?username=swinter-ctrl&style=flat-square&color=a371f7&label=profile+views">
 <a href="https://www.linkedin.com/in/utkarsh-pal-020666289/"><img src="https://img.shields.io/badge/LinkedIn-Utkarsh_Pal-e6edf3?style=flat-square&logo=linkedin&logoColor=e6edf3&labelColor=0d1117"></a>
-<a href="https://leetcode.com/u/Swinter__X/"><img src="https://img.shields.io/badge/LeetCode-159_solved-e6edf3?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=0d1117"></a>
+<a href="https://leetcode.com/u/Swinter__X/"><img src="https://img.shields.io/badge/LeetCode-160_solved-e6edf3?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=0d1117"></a>
 <img src="https://img.shields.io/badge/%E2%97%8F_Open_to-work-4ade80?style=flat-square&labelColor=0d1117">
 
 </div>
@@ -30,8 +30,8 @@ I build **AI/ML systems** and the **full-stack apps** around them: computer visi
 ## ◉ &nbsp;Now
 
 - ❄️ **Selected as a contributor in WoCS and SWoC (Social Winter of Code)**, contributing to open source projects through both programs.
-- 🔀 **Contributing upstream**: 19 merged pull requests, including [6 in Kenri](https://github.com/SynthReaper/Kenri/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged) (encrypted vault backup, receipt verification) and [8 in FirstIssue.dev](https://github.com/anmolsah/firstissue.dev/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged).
-- 🧠 **Solving DSA on [LeetCode](https://leetcode.com/u/Swinter__X/)**: 159 solved, incl. 75 medium and 24 hard.
+- 🔀 **Contributing upstream**: 26 merged pull requests, including [10 in Kenri](https://github.com/SynthReaper/Kenri/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged) (signed bundles with key rotation, encrypted vault backup, receipt verification) and [8 in FirstIssue.dev](https://github.com/anmolsah/firstissue.dev/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged).
+- 🧠 **Solving DSA on [LeetCode](https://leetcode.com/u/Swinter__X/)**: 160 solved, incl. 75 medium and 24 hard.
 
 <br>
 
@@ -86,13 +86,16 @@ I build **AI/ML systems** and the **full-stack apps** around them: computer visi
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/Kuldeeep18/gitcompare/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/Kuldeeep18.png?size=96" width="56" alt="Kuldeeep18"></a><br><b>gitcompare</b><br><sub>Kuldeeep18 · 63★</sub><br><sub>Accessibility: landmarks, focus, reduced motion</sub></td>
-<td align="center" width="33%"><a href="https://github.com/SynthReaper/Kenri/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/SynthReaper.png?size=96" width="56" alt="SynthReaper"></a><br><b>Kenri</b><br><sub>SynthReaper · 61★ · 6 PRs</sub><br><sub>Vault backup, receipt verify page, key validation</sub></td>
-<td align="center" width="33%"><a href="https://github.com/anmolsah/firstissue.dev/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/anmolsah.png?size=96" width="56" alt="anmolsah"></a><br><b>firstissue.dev</b><br><sub>anmolsah · 44★ · 8 PRs</sub><br><sub>Features, CI and developer guides</sub></td>
+<td align="center" width="33%"><a href="https://github.com/Kuldeeep18/gitcompare/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/Kuldeeep18.png?size=96" width="56" alt="Kuldeeep18"></a><br><b>gitcompare</b><br><sub>Kuldeeep18 · 69★ · 2 PRs</sub><br><sub>Accessibility and dynamic page titles</sub></td>
+<td align="center" width="33%"><a href="https://github.com/SynthReaper/Kenri/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/SynthReaper.png?size=96" width="56" alt="SynthReaper"></a><br><b>Kenri</b><br><sub>SynthReaper · 64★ · 10 PRs</sub><br><sub>Signed bundles, key rotation, vault backup</sub></td>
+<td align="center" width="33%"><a href="https://github.com/KanishJebaMathewM/DSA_Studio/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/KanishJebaMathewM.png?size=96" width="56" alt="KanishJebaMathewM"></a><br><b>DSA_Studio</b><br><sub>KanishJebaMathewM · 61★</sub><br><sub>Easier-to-scan profile overview</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/priyanshiy1312-ui/Sprout/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/priyanshiy1312-ui.png?size=96" width="56" alt="priyanshiy1312-ui"></a><br><b>Sprout</b><br><sub>priyanshiy1312-ui · 27★</sub><br><sub>Keyboard navigation and screen readers</sub></td>
-<td align="center" width="33%"><a href="https://github.com/Arxana04/Morphora/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/Arxana04.png?size=96" width="56" alt="Arxana04"></a><br><b>Morphora</b><br><sub>Arxana04 · 7★</sub><br><sub>Character name input in the 3D studio</sub></td>
+<td align="center" width="33%"><a href="https://github.com/anmolsah/firstissue.dev/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/anmolsah.png?size=96" width="56" alt="anmolsah"></a><br><b>firstissue.dev</b><br><sub>anmolsah · 44★ · 8 PRs</sub><br><sub>Features, CI and developer guides</sub></td>
+<td align="center" width="33%"><a href="https://github.com/priyanshiy1312-ui/Sprout/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/priyanshiy1312-ui.png?size=96" width="56" alt="priyanshiy1312-ui"></a><br><b>Sprout</b><br><sub>priyanshiy1312-ui · 29★</sub><br><sub>Keyboard navigation and screen readers</sub></td>
+<td align="center" width="33%"><a href="https://github.com/Arxana04/Morphora/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/Arxana04.png?size=96" width="56" alt="Arxana04"></a><br><b>Morphora</b><br><sub>Arxana04 · 7★ · 2 PRs</sub><br><sub>3D studio name input and undo state</sub></td>
+</tr>
+<tr>
 <td align="center" width="33%"><a href="https://github.com/Ankit-git801/squadup/pulls?q=is%3Apr+author%3Aswinter-ctrl+is%3Amerged"><img src="https://github.com/Ankit-git801.png?size=96" width="56" alt="Ankit-git801"></a><br><b>squadup</b><br><sub>Ankit-git801 · 2 PRs</sub><br><sub>Groq LLM provider and tests</sub></td>
 </tr>
 </table>
